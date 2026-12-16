@@ -1,3 +1,4 @@
+# Параметры конфигурации.
 import os
 from pathlib import Path
 

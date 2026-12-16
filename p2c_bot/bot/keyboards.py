@@ -1,3 +1,4 @@
+# Клавиатуры Telegram.
 from aiogram.enums import ButtonStyle
 from aiogram.types import (
     InlineKeyboardButton,

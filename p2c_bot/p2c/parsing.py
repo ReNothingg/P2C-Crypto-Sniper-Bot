@@ -1,3 +1,4 @@
+# Разбор данных P2C.
 from decimal import Decimal, InvalidOperation
 from typing import Any
 

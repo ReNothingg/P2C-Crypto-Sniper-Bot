@@ -1,3 +1,4 @@
+# Логика автоматического захвата платежей.
 from __future__ import annotations
 
 import asyncio

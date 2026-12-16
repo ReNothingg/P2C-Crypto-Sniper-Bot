@@ -1,3 +1,4 @@
+# Проверка доступа к боту.
 from collections.abc import Awaitable, Callable
 from typing import Any
 
